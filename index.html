@@ -1,1 +1,80 @@
-hi
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Solve Maths Problems</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body {
+      background-color: #161b26;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      background: #1f2636;
+      border-left: 8px solid #6ec194;
+      border-radius: 12px;
+      max-width: 600px;
+      width: 100%;
+      padding: 32px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+    }
+    .badge {
+      display: inline-block;
+      background: #0a4abf;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 28px; margin-bottom: 20px; }
+    .step {
+      background: #161b26;
+      border: 1px solid #2e384d;
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-bottom: 12px;
+      cursor: pointer;
+      transition: border-color 0.2s;
+    }
+    .step:hover { border-color: #6ec194; }
+    .step-title { font-weight: 700; color: #6ec194; display: flex; justify-content: space-between; }
+    .step-desc { color: #cbd5e1; font-size: 14px; margin-top: 8px; display: none; line-height: 1.5; }
+    .step.active .step-desc { display: block; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge">Interactive Guide</span>
+    <h1>How to Solve Maths Problems</h1>
+
+    <div class="step active" onclick="this.classList.toggle('active')">
+      <div class="step-title"><span>1. Read & Spot the Goal</span><span>+</span></div>
+      <div class="step-desc">Highlight the numbers you are given and underline the exact question you need to answer.</div>
+    </div>
+
+    <div class="step" onclick="this.classList.toggle('active')">
+      <div class="step-title"><span>2. Pick Your Formula or Strategy</span><span>+</span></div>
+      <div class="step-desc">Write down the rule, equation, or diagram that connects your given info to the target answer.</div>
+    </div>
+
+    <div class="step" onclick="this.classList.toggle('active')">
+      <div class="step-title"><span>3. Break It Into Small Steps</span><span>+</span></div>
+      <div class="step-desc">Solve one operation at a time (follow PEMDAS/BEDMAS) instead of doing everything in your head.</div>
+    </div>
+
+    <div class="step" onclick="this.classList.toggle('active')">
+      <div class="step-title"><span>4. Double-Check Your Answer</span><span>+</span></div>
+      <div class="step-desc">Plug your final number back into the original equation to make sure both sides match.</div>
+    </div>
+  </div>
+</body>
+</html>
